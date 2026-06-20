@@ -1,0 +1,56 @@
+[
+  {
+    "key": "alma-floral",
+    "name": "Alma Floral",
+    "description": "Sos una persona romántica, sensible y con una profunda conexión con la belleza del mundo. Encontrás magia en los detalles pequeños y tenés el don de hacer que quienes te rodean se sientan especiales. Tu fragancia ideal evoca jardines en primavera, momentos de ternura y una elegancia natural que no necesita esfuerzo.",
+    "shortDescription": "Romántico/a, sensible y conectado/a con la belleza",
+    "primaryNotes": ["Floral", "Fresco"],
+    "keywords": ["romántico/a", "sensible", "elegante", "detallista"],
+    "dominantNotes": ["floral", "fresh"]
+  },
+  {
+    "key": "espiritu-libre",
+    "name": "Espíritu Libre",
+    "description": "Vivís la vida con intensidad y curiosidad. Para vos cada día es una aventura y tu fragancia refleja esa vitalidad que contagiás a todos. Buscás frescura, libertad y una energía que te acompañe desde la mañana hasta la noche sin perder ni un ápice de personalidad.",
+    "shortDescription": "Vital, curioso/a y con una energía que contagia",
+    "primaryNotes": ["Fresco", "Cítrico"],
+    "keywords": ["libre", "enérgico/a", "vital", "espontáneo/a"],
+    "dominantNotes": ["fresh", "citrus"]
+  },
+  {
+    "key": "alma-profunda",
+    "name": "Alma Profunda",
+    "description": "Tenés una presencia que no pasa desapercibida. Sos sofisticado/a, seguro/a y con una profundidad que fascina a quienes te conocen. Tu fragancia es tu firma personal: poderosa, memorable y con capas que se descubren lentamente, igual que vos.",
+    "shortDescription": "Sofisticado/a, seguro/a y con presencia magnética",
+    "primaryNotes": ["Amaderado", "Oriental"],
+    "keywords": ["sofisticado/a", "profundo/a", "seguro/a", "memorable"],
+    "dominantNotes": ["woody", "oriental"]
+  },
+  {
+    "key": "alma-oriental",
+    "name": "Alma Oriental",
+    "description": "Sos magnético/a, apasionado/a y dejás una impresión que dura mucho más que tu presencia. Tenés un mundo interior rico y complejo, y tu fragancia lo refleja: cálida, especiada, envolvente. Quien te huele, no te olvida.",
+    "shortDescription": "Magnético/a, apasionado/a y absolutamente inolvidable",
+    "primaryNotes": ["Oriental", "Gourmand"],
+    "keywords": ["magnético/a", "apasionado/a", "sensual", "exótico/a"],
+    "dominantNotes": ["oriental", "gourmand"]
+  },
+  {
+    "key": "dulce-tentacion",
+    "name": "Dulce Tentación",
+    "description": "Tenés un encanto irresistible y una calidez que envuelve a todos. Sos auténtico/a, cariñoso/a y con una personalidad que atrae como un imán. Tu fragancia es cálida, dulce y seductora: un abrazo olfativo que nadie quiere que termine.",
+    "shortDescription": "Encantador/a, cálido/a y con un atractivo irresistible",
+    "primaryNotes": ["Gourmand", "Oriental"],
+    "keywords": ["encantador/a", "cálido/a", "seductor/a", "auténtico/a"],
+    "dominantNotes": ["gourmand", "woody"]
+  },
+  {
+    "key": "elegancia-natural",
+    "name": "Elegancia Natural",
+    "description": "Tu elegancia es innata y sin esfuerzo. Combinás la frescura de lo natural con una sofisticación que viene de adentro. Sos equilibrado/a, inteligente y tu presencia siempre suma. Tu fragancia refleja esa armonía perfecta entre lo fresco y lo refinado.",
+    "shortDescription": "Equilibrado/a, natural y con una elegancia sin esfuerzo",
+    "primaryNotes": ["Amaderado", "Fresco"],
+    "keywords": ["equilibrado/a", "elegante", "natural", "refinado/a"],
+    "dominantNotes": ["woody", "fresh"]
+  }
+]

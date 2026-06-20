@@ -1,0 +1,338 @@
+[
+  {
+    "id": 1,
+    "key": "personalidad",
+    "pregunta": "¿Cómo te describirías en una palabra?",
+    "subtitulo": "Tu esencia comienza aquí",
+    "opciones": [
+      {
+        "label": "Soñador/a y romántico/a",
+        "icon": "✦",
+        "scores": { "floral": 30, "fresh": 10, "citrus": 10, "oriental": 0, "gourmand": 0, "woody": 5 }
+      },
+      {
+        "label": "Apasionado/a e intenso/a",
+        "icon": "✦",
+        "scores": { "oriental": 25, "gourmand": 10, "woody": 10, "floral": 5, "fresh": 0, "citrus": 0 }
+      },
+      {
+        "label": "Libre y enérgico/a",
+        "icon": "✦",
+        "scores": { "fresh": 25, "citrus": 25, "floral": 5, "oriental": 0, "gourmand": 0, "woody": 0 }
+      },
+      {
+        "label": "Dulce y cálido/a",
+        "icon": "✦",
+        "scores": { "gourmand": 30, "floral": 15, "oriental": 10, "fresh": 0, "citrus": 0, "woody": 0 }
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "key": "estilo_vida",
+    "pregunta": "¿Cuál de estos momentos te representa más?",
+    "subtitulo": "Tu estilo de vida dice mucho de vos",
+    "opciones": [
+      {
+        "label": "Un café tranquilo rodeado de flores",
+        "icon": "✦",
+        "scores": { "floral": 25, "fresh": 15, "citrus": 10, "oriental": 0, "gourmand": 5, "woody": 0 }
+      },
+      {
+        "label": "Una cena íntima a la luz de velas",
+        "icon": "✦",
+        "scores": { "oriental": 25, "gourmand": 15, "woody": 15, "floral": 0, "fresh": 0, "citrus": 0 }
+      },
+      {
+        "label": "Un día de sol en la playa",
+        "icon": "✦",
+        "scores": { "citrus": 30, "fresh": 25, "floral": 5, "oriental": 0, "gourmand": 0, "woody": 0 }
+      },
+      {
+        "label": "Una mañana en el bosque entre naturaleza",
+        "icon": "✦",
+        "scores": { "woody": 25, "fresh": 15, "floral": 5, "oriental": 0, "gourmand": 0, "citrus": 10 }
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "key": "intensidad",
+    "pregunta": "¿Qué tan presente querés que sea tu fragancia?",
+    "subtitulo": "La intensidad también es una decisión personal",
+    "opciones": [
+      {
+        "label": "Suave y discreta, casi un secreto",
+        "icon": "✦",
+        "scores": { "fresh": 25, "floral": 15, "citrus": 15, "oriental": 0, "gourmand": 0, "woody": 0 }
+      },
+      {
+        "label": "Presente sin exagerar, equilibrada",
+        "icon": "✦",
+        "scores": { "floral": 20, "woody": 10, "fresh": 15, "citrus": 5, "oriental": 0, "gourmand": 0 }
+      },
+      {
+        "label": "Que dejés huella cuando entrás",
+        "icon": "✦",
+        "scores": { "oriental": 25, "woody": 20, "gourmand": 5, "floral": 0, "fresh": 0, "citrus": 0 }
+      },
+      {
+        "label": "Intensa, cálida y dulce, que dure todo el día",
+        "icon": "✦",
+        "scores": { "gourmand": 30, "oriental": 15, "woody": 10, "floral": 0, "fresh": 0, "citrus": 0 }
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "key": "estacion",
+    "pregunta": "¿En qué estación del año te sentís más vos?",
+    "subtitulo": "Las estaciones también hablan de tu esencia",
+    "opciones": [
+      {
+        "label": "Primavera en flor",
+        "icon": "✦",
+        "scores": { "floral": 30, "fresh": 15, "citrus": 10, "oriental": 0, "gourmand": 0, "woody": 0 }
+      },
+      {
+        "label": "Verano luminoso y cítrico",
+        "icon": "✦",
+        "scores": { "citrus": 35, "fresh": 20, "floral": 5, "oriental": 0, "gourmand": 0, "woody": 0 }
+      },
+      {
+        "label": "Otoño profundo y amaderado",
+        "icon": "✦",
+        "scores": { "woody": 30, "oriental": 15, "gourmand": 5, "floral": 0, "fresh": 0, "citrus": 0 }
+      },
+      {
+        "label": "Invierno dulce y cálido",
+        "icon": "✦",
+        "scores": { "gourmand": 30, "oriental": 20, "woody": 5, "floral": 0, "fresh": 0, "citrus": 0 }
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "key": "imagen",
+    "pregunta": "¿Cómo preferís que te recuerden?",
+    "subtitulo": "La impresión que dejás importa",
+    "opciones": [
+      {
+        "label": "Romántico/a e inolvidable",
+        "icon": "✦",
+        "scores": { "floral": 30, "oriental": 5, "gourmand": 10, "fresh": 5, "citrus": 0, "woody": 0 }
+      },
+      {
+        "label": "Elegante y sofisticado/a",
+        "icon": "✦",
+        "scores": { "woody": 25, "floral": 10, "fresh": 10, "oriental": 5, "gourmand": 0, "citrus": 0 }
+      },
+      {
+        "label": "Fresco/a y lleno/a de energía",
+        "icon": "✦",
+        "scores": { "fresh": 25, "citrus": 25, "floral": 5, "oriental": 0, "gourmand": 0, "woody": 0 }
+      },
+      {
+        "label": "Sensual y misterioso/a",
+        "icon": "✦",
+        "scores": { "oriental": 30, "woody": 15, "gourmand": 10, "floral": 0, "fresh": 0, "citrus": 0 }
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "key": "floral",
+    "pregunta": "¿Te atraen las fragancias florales?",
+    "subtitulo": "Las flores también tienen personalidad propia",
+    "opciones": [
+      {
+        "label": "Me encantan, siempre las elijo",
+        "icon": "✦",
+        "scores": { "floral": 40, "fresh": 5, "citrus": 5, "oriental": 0, "gourmand": 0, "woody": 0 }
+      },
+      {
+        "label": "Sí, si son suaves y delicadas",
+        "icon": "✦",
+        "scores": { "floral": 20, "fresh": 15, "citrus": 10, "oriental": 0, "gourmand": 0, "woody": 0 }
+      },
+      {
+        "label": "Solo si tienen algo especial o profundo",
+        "icon": "✦",
+        "scores": { "floral": 10, "oriental": 10, "woody": 10, "fresh": 0, "gourmand": 0, "citrus": 0 }
+      },
+      {
+        "label": "No, prefiero algo más intenso o fresco",
+        "icon": "✦",
+        "scores": { "woody": 15, "oriental": 10, "citrus": 10, "fresh": 10, "floral": 0, "gourmand": 0 }
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "key": "citricos",
+    "pregunta": "¿Qué te parecen los aromas cítricos y frescos?",
+    "subtitulo": "Lo cítrico es vitalidad, limpieza y optimismo",
+    "opciones": [
+      {
+        "label": "Me encantan, me hacen sentir vivo/a",
+        "icon": "✦",
+        "scores": { "citrus": 40, "fresh": 25, "floral": 5, "oriental": 0, "gourmand": 0, "woody": 0 }
+      },
+      {
+        "label": "Me gustan mezclados con algo floral",
+        "icon": "✦",
+        "scores": { "citrus": 20, "floral": 20, "fresh": 10, "oriental": 0, "gourmand": 0, "woody": 0 }
+      },
+      {
+        "label": "Solo para el verano o el día",
+        "icon": "✦",
+        "scores": { "citrus": 15, "fresh": 15, "floral": 5, "oriental": 0, "gourmand": 0, "woody": 5 }
+      },
+      {
+        "label": "Los evito, prefiero algo más cálido",
+        "icon": "✦",
+        "scores": { "oriental": 15, "woody": 15, "gourmand": 10, "floral": 0, "fresh": 0, "citrus": 0 }
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "key": "dulzura",
+    "pregunta": "¿Cómo te relacionás con los aromas dulces?",
+    "subtitulo": "Lo dulce también es una forma de seducción",
+    "opciones": [
+      {
+        "label": "Me encantan, los busco siempre",
+        "icon": "✦",
+        "scores": { "gourmand": 40, "oriental": 10, "floral": 5, "fresh": 0, "citrus": 0, "woody": 0 }
+      },
+      {
+        "label": "Un toque dulce está perfecto",
+        "icon": "✦",
+        "scores": { "gourmand": 20, "floral": 15, "oriental": 5, "fresh": 0, "citrus": 0, "woody": 0 }
+      },
+      {
+        "label": "Solo si no son empalagosos",
+        "icon": "✦",
+        "scores": { "gourmand": 10, "woody": 10, "fresh": 5, "floral": 0, "oriental": 0, "citrus": 0 }
+      },
+      {
+        "label": "No, prefiero algo fresco o amaderado",
+        "icon": "✦",
+        "scores": { "fresh": 20, "citrus": 15, "woody": 10, "floral": 0, "oriental": 0, "gourmand": 0 }
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "key": "madera",
+    "pregunta": "¿Cómo te sentís con los aromas amaderados?",
+    "subtitulo": "Lo amaderado habla de profundidad y carácter",
+    "opciones": [
+      {
+        "label": "Me fascinan, me transmiten seguridad",
+        "icon": "✦",
+        "scores": { "woody": 40, "oriental": 5, "fresh": 5, "floral": 0, "gourmand": 0, "citrus": 0 }
+      },
+      {
+        "label": "Me gustan combinados con flores",
+        "icon": "✦",
+        "scores": { "woody": 20, "floral": 20, "fresh": 5, "oriental": 0, "gourmand": 0, "citrus": 0 }
+      },
+      {
+        "label": "Los prefiero suaves, con algo fresco",
+        "icon": "✦",
+        "scores": { "woody": 15, "fresh": 20, "citrus": 10, "floral": 0, "oriental": 0, "gourmand": 0 }
+      },
+      {
+        "label": "Prefiero evitarlos",
+        "icon": "✦",
+        "scores": { "floral": 15, "fresh": 15, "citrus": 10, "oriental": 0, "gourmand": 0, "woody": 0 }
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "key": "oriental",
+    "pregunta": "¿Qué te parece lo oriental y especiado?",
+    "subtitulo": "Lo oriental es calidez, sensualidad y misterio",
+    "opciones": [
+      {
+        "label": "Me enamora, me siento único/a",
+        "icon": "✦",
+        "scores": { "oriental": 40, "woody": 10, "gourmand": 5, "floral": 0, "fresh": 0, "citrus": 0 }
+      },
+      {
+        "label": "Me gusta, con moderación",
+        "icon": "✦",
+        "scores": { "oriental": 20, "woody": 10, "floral": 5, "fresh": 0, "gourmand": 0, "citrus": 0 }
+      },
+      {
+        "label": "Solo para la noche o eventos",
+        "icon": "✦",
+        "scores": { "oriental": 15, "woody": 5, "floral": 5, "fresh": 0, "gourmand": 5, "citrus": 0 }
+      },
+      {
+        "label": "No es para mí, prefiero algo más fresco",
+        "icon": "✦",
+        "scores": { "fresh": 20, "floral": 15, "citrus": 15, "oriental": 0, "gourmand": 0, "woody": 0 }
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "key": "momento",
+    "pregunta": "¿Para qué momento buscás un perfume principalmente?",
+    "subtitulo": "Cada momento merece su propia esencia",
+    "opciones": [
+      {
+        "label": "Para el día a día, algo fresco y liviano",
+        "icon": "✦",
+        "scores": { "fresh": 25, "citrus": 20, "floral": 5, "oriental": 0, "gourmand": 0, "woody": 0 }
+      },
+      {
+        "label": "Para el trabajo, algo elegante y amaderado",
+        "icon": "✦",
+        "scores": { "woody": 20, "floral": 10, "fresh": 10, "oriental": 5, "gourmand": 0, "citrus": 5 }
+      },
+      {
+        "label": "Para salidas románticas o eventos",
+        "icon": "✦",
+        "scores": { "floral": 20, "oriental": 15, "gourmand": 10, "fresh": 0, "citrus": 0, "woody": 5 }
+      },
+      {
+        "label": "Para la noche, algo que seduzca y perdure",
+        "icon": "✦",
+        "scores": { "oriental": 25, "gourmand": 20, "woody": 10, "floral": 0, "fresh": 0, "citrus": 0 }
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "key": "aroma_favorito",
+    "pregunta": "Si pudiera existir un aroma que te defina, ¿cuál elegiría?",
+    "subtitulo": "Tu aroma ideal revela tu esencia más profunda",
+    "opciones": [
+      {
+        "label": "Flores y primavera: delicado y romántico",
+        "icon": "✦",
+        "scores": { "floral": 40, "fresh": 10, "citrus": 5, "oriental": 0, "gourmand": 0, "woody": 0 }
+      },
+      {
+        "label": "Limón y brisa marina: fresco y vibrante",
+        "icon": "✦",
+        "scores": { "citrus": 40, "fresh": 30, "floral": 0, "oriental": 0, "gourmand": 0, "woody": 0 }
+      },
+      {
+        "label": "Vainilla y caramelo: dulce y envolvente",
+        "icon": "✦",
+        "scores": { "gourmand": 45, "oriental": 10, "floral": 5, "fresh": 0, "citrus": 0, "woody": 0 }
+      },
+      {
+        "label": "Cedro y oud: profundo y sofisticado",
+        "icon": "✦",
+        "scores": { "woody": 35, "oriental": 25, "gourmand": 0, "floral": 0, "fresh": 0, "citrus": 0 }
+      }
+    ]
+  }
+]
